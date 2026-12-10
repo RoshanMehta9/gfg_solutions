@@ -1,8 +1,4 @@
-## 01. 75 DAYS GFG POTD ARTICLE CHALLENGE CHALLENGE(DAY 3/75)
 
-The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/reverse-a-string/1)
-
-### Problem Description
 
 **Task:** Given a string s, reverse the string.Examples:Input: s = "Geeks"
 
